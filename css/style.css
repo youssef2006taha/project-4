@@ -1,0 +1,201 @@
+* {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body
+{
+    background-color: #434950;
+}
+
+header
+{
+    height: 100px;
+    width: 100%;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+header img
+{
+    height: 100px;
+}
+
+header div
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#cartIcon
+{
+    position: relative;
+    font-size: 20px;
+}
+
+#countProductsCart
+{
+    width: 18px;
+    height: 18px;
+    font-size: 12px;
+    background-color: red;
+    border-radius: 50% ;
+    position: absolute;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    margin: -35px 0 0 15px;
+}
+
+#showProducts
+{
+    width: 210px;
+    border-radius: 10px;
+    position: absolute;
+    z-index: 5;
+    display: none;
+    flex-direction: column;
+    background-color: rgb(190, 190, 190);
+    right: 5px;
+    top: 104px;
+    overflow: hidden;
+}
+
+.showProducts-products
+{
+    width: 100%;
+    max-height: 510px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    border-bottom: 1px solid gray;
+    overflow: auto;
+}
+.showProducts-card
+{
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    border-radius: 10px;
+    background-color: beige;
+}
+.showProducts-name
+{
+    width: 100%;
+    font-weight: 600;
+    text-align: center;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.showProducts-counter
+{
+    margin: -25px 0 -20px 0;
+}
+.showProducts-counter p
+{
+    margin-top: 15px;
+}
+
+.showProducts-show
+{
+    padding-bottom: 10px;
+}
+.showProducts-show a
+{
+    display: block;
+    color: black;
+    text-decoration: none;
+    margin-top: -10px;
+    padding: 5px;
+    width: 250px;
+    text-align: center;
+}
+.showProducts-show a:hover
+{
+    background-color: rgba(0, 0, 0, 0.2);
+    
+}
+
+/**=========== search =========== */
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 70%;
+    margin: 30px auto;
+}
+
+.search-select,
+.search-input,
+.search-btn {
+    height: 45px;
+    font-size: 16px;
+}
+
+.search-select {
+    padding: 0 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+}
+
+.search-input {
+    flex: 1;
+    padding: 0 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+}
+
+.search-select:focus , .search-input:focus {
+    outline: none !important;
+    border-color: #7aa0ff;
+    box-shadow: 0 0 5px 3px rgba(44, 71, 115, 0.4);
+}
+
+.search-btn {
+    padding: 0 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2d2f36;
+    color: white;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    background-color: #1f2024;
+}
+
+/**=========== products =========== */
+
+#products_container {
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin: auto;
+}
+
+.item {
+    text-align: center;
+}
+
+.item-icon
+{
+    margin-right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+

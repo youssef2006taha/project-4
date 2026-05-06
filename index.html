@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!--* header ============================================= -->
+
+<header>
+    <a href="index.html"><img src="image/logo.jpeg" alt=""></a>
+
+    <div id="header_submit" style="display: block;">
+        <a class="btn btn-outline-info" href="sign_in.html">log in</a>
+        <a class="btn btn-outline-success" href="sign_up.html">register</a>
+    </div>
+
+    <div id="user_info" style="display: none;">
+        <p id="userName"></p>
+        <div class="products">
+            <button id="cartIcon" class="btn"><i class="fa-solid fa-cart-shopping"></i><span id="countProductsCart">0</span></button>
+            <div id="showProducts">
+                <div class="showProducts-products"></div>
+                <div class="showProducts-show"><a href="cart.html">View All Products</a></div>
+            </div>
+        </div>
+        <a id="log_out" class="btn btn-outline-danger">log out</a>
+    </div>
+</header>
+
+<!--* search ============================================= -->
+
+<div class="search-container">
+    <select class="search-select">
+        <option value="All" selected>All Products</option>
+        <option value="S_name">Search by Product Name</option>
+        <option value="S_category">Search by Category</option>
+    </select>
+
+    <input type="text" class="search-input" placeholder="Search..."/>
+
+    <button class="search-btn">Search</button>
+</div>
+
+
+<!--* products ============================================= -->
+
+<div id="products_container"></div>
+
+<!--* script ============================================= -->
+
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/scipt.js"></script>
+    <script src="js/userData.js"></script>
+
+</body>
+</html>
